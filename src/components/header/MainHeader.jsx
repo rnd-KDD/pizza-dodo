@@ -1,8 +1,9 @@
-
+import "./MainHeader.css"
 function Header() {
     return (
-        <>
-            <header>
+        <>  
+              <div className="line"></div>
+            <header className="MainHeader">
                 <div className="container">
                     <div className="head">
                         <div className="left">
