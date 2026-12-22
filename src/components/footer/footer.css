@@ -1,0 +1,55 @@
+.foot{
+    display: flex;
+    height: 3vh;
+    align-items: flex-start;
+    padding-top: 30px;
+    justify-content: space-between;
+}
+
+.foot_left{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.foot_left>h3{
+    font-size: 25px;
+    color:#9F9F9F;
+}
+
+.jk{
+    display: flex;
+    gap:50px
+}
+
+.jk>a{
+    color: #9F9F9F;
+
+}
+.jk>a:hover{
+    color: white;
+}
+.foot_right{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+.foot_right>span{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: #181A1F;
+}
+.icon{
+    color: #9F9F9F;
+    font-size: 25px;
+  
+}
+
+.foot_right>span:hover{
+    transform: scale(1.1);
+    transition: 1s;
+}

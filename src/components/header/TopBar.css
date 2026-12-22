@@ -9,6 +9,7 @@ header{
 }
 a{
     color: white;
+    text-decoration: none;
 }
 .topBar_l{
     display: flex;
@@ -98,4 +99,7 @@ span:hover{
   height: 30px;
   height: 30px;  
 }
-
+a:hover{
+ color: #F66101;
+ transition: .5s;
+}

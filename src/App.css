@@ -72,27 +72,3 @@ main {
     gap: 10px 24px 10px;
 }
 
-.foot {
-    padding: 25px  25px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    color: white;
-}
-
-.jk {
-    display: flex;
-    flex-direction: column-reverse;
-    gap: 5px;
-}
-
-a {
-    color: grey;
-    text-decoration: none;
-    font-size: 14px;
-    cursor: pointer;
-}
-
-a:hover {
-    color: #FF6900;
-}
