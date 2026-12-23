@@ -2,7 +2,6 @@ import "./MainHeader.css"
 function Header() {
     return (
         <>  
-              <div className="line"></div>
             <header className="MainHeader">
                 <div className="container">
                     <div className="head">

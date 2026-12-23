@@ -1,0 +1,40 @@
+.card>img {
+    width: 200px;
+    height: 200px;
+}
+
+.card>button {
+    width: 160px;
+    height: 40px;
+    border-radius: 30px;
+    border: none;
+    background-color: #2B2B2F;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.card>button:hover {
+    transition: 1s;
+    background-color: #e25f02;
+}
+
+.card {
+    color: white;
+    width: 200px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.card:hover{
+    transition: 1s;
+    transform: scale(1.04);
+}
+
+.card>img:hover {
+    transition: 1s;
+}

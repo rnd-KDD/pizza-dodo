@@ -1,5 +1,4 @@
 import './App.css'
-import Card from './components/card'
 import Footer from './components/footer/footer'
 import TopFooter from './components/footer/TopFooter'
 import Header from './components/header/MainHeader'
@@ -9,12 +8,13 @@ function App() {
 
   return (
     <>
-      <TopBar/>
+      <TopBar />
+      <div className="line"></div>
       <Header />
 
-     
-      <TopFooter/>
-      <Footer/>
+
+      <TopFooter />
+      <Footer />
     </>
   )
 }

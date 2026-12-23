@@ -1,0 +1,122 @@
+.orangeLine {
+     max-width: 1280px; 
+    background-color: #FF6400;
+    display: flex;
+    height: 70px;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 15px;
+    padding-left: 15px;
+    border-radius: 50px;
+}
+
+.text_foot {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.text_foot>p {
+    color: white;
+    font-weight: 500;
+}
+
+.hat {
+    color: white;
+    font-size: 60px;
+
+}
+
+.orangeLine>button {
+    width: 250px;
+    border: none;
+    padding: 17px;
+    border-radius: 50px;
+    background-color: #1B1D22;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.main_Foot {
+    max-width: 1280px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    margin: 50px 0px;
+}
+
+.main_left_top {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 35px;
+}
+
+.main_left {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+
+}
+
+.main_left_left,
+.main_left_middle,
+.main_left_right {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    white-space: nowrap;
+}
+
+.main_left_top h5 {
+    color: #888888;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 4px 0;
+}
+
+.main_left_top a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.main_left_top a:hover {
+    color: #888888;
+    transition: none;
+}
+
+.main_left_bottom {
+    display: flex;
+    gap: 80px;
+}
+
+.main_left_bottom>div>*:first-child {
+    color: #ffffff;
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.main_right {
+   display: grid;
+  grid-template-columns: repeat(3, 135px); 
+  gap: 10px;
+}
+
+.main_right img {
+   height: 38px;          
+  width: auto;
+  max-width: 100%;  
+}
+
+.som>h5,
+.pizza>h5{
+    color:#888888;
+    font-size: 14px;
+    font-weight: 400;
+}
+
