@@ -2,7 +2,7 @@ import "./TopBar.css"
 import Global from "../../../public/global.svg"
 function TopBar() {
     return (
-        <>
+        <div className="head">
             <div className="container">
                 <header>
                     <div className="topBar_l">
@@ -37,7 +37,7 @@ function TopBar() {
                 </header>
 
             </div>
-        </>
+        </div>
     )
 }
 

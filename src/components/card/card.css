@@ -21,7 +21,7 @@
 }
 
 .card {
-    color: white;
+    color: rgb(255, 255, 255);
     width: 200px;
     height: 300px;
     display: flex;
